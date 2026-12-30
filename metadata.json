@@ -1,0 +1,6 @@
+{
+  "name": "Reina's Royal Touch Cleaning",
+  "description": "Residential & commercial cleaning specialists serving Fairfield County, CT for over 25 years. Instant bilingual estimate calculator, service showcase, and direct booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

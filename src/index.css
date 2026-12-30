@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-teal-deep: #1E5F63;
+  --color-teal-dark: #123E41;
+  --color-gold-champagne: #D8B25C;
+  --color-gold-dark: #B9923B;
+  --color-gold-soft: #F3E8CC;
+  --color-cream-warm: #FBF7EE;
+  --color-charcoal: #1F292B;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-script: "Dancing Script", cursive;
+
+  --shadow-soft: 0 14px 36px -12px rgba(18, 62, 65, 0.12);
+  --shadow-gold: 0 10px 26px -8px rgba(216, 178, 92, 0.45);
+  --shadow-glass: 0 18px 40px -15px rgba(18, 62, 65, 0.22);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream-warm);
+    color: var(--color-charcoal);
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+/* Custom range slider for quote room count */
+input[type="range"].brand-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 9999px;
+  background: #E7D9B9;
+  outline: none;
+}
+
+input[type="range"].brand-slider:focus-visible {
+  outline: 2px solid #1E5F63;
+  outline-offset: 4px;
+}
+
+input[type="range"].brand-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #1E5F63;
+  border: 3px solid #D8B25C;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(18, 62, 65, 0.28);
+  transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].brand-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+input[type="range"].brand-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #1E5F63;
+  border: 3px solid #D8B25C;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(18, 62, 65, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
